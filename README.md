@@ -89,7 +89,7 @@ Software developer and AI product builder focused on building practical web and 
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+</p> 
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/MrBri-an">MrBri-an</a></i></p>
